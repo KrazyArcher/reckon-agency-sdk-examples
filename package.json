@@ -1,0 +1,11 @@
+{
+  "name": "reckon-agency-sdk-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public API usage examples for the Reckon Apify Actors",
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  }
+}
